@@ -110,7 +110,9 @@
 
   .tc-reviews .rv-cta-button:hover {
     opacity: 1;
-    background-color: color-mix(in srgb, var(--color-button) 86%, #000);
+    background-color: var(--color-foreground);
+    color: var(--color-background);
+    text-decoration: underline;
   }
 
   .tc-reviews .rv-cta-link,
@@ -142,7 +144,8 @@
   .tc-reviews .rv-review-verified {
     padding: 0.125rem 0.5rem;
     border-radius: 999px;
-    background-color: color-mix(in srgb, var(--brand-navy) 14%, #fff);
+    border: 1px solid var(--brand-navy);
+    background-color: #fff;
     color: var(--brand-navy);
     font-style: normal;
     font-weight: var(--font-body-weight-bold);
@@ -218,7 +221,8 @@
   body .rv-dialog-error {
     border: 0;
     border-radius: var(--radius-input);
-    background-color: color-mix(in srgb, var(--brand-clay) 28%, #fff);
-    color: var(--brand-brick);
+    border: 1px solid var(--brand-rust);
+    background-color: #fff;
+    color: var(--brand-rust);
   }
 {% endstylesheet %}

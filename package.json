@@ -7,7 +7,8 @@
   "scripts": {
     "check": "shopify theme check --fail-level error",
     "contrast": "node scripts/check-contrast.mjs",
-    "test": "npm run check && npm run contrast",
+    "brand": "node scripts/check-brand-colors.mjs",
+    "test": "npm run check && npm run contrast && npm run brand",
     "dev": "shopify theme dev"
   },
   "devDependencies": {

@@ -35,11 +35,11 @@
                   when 'mineral', 'chart'
                     assign circle = 'icon-circle--navy'
                   when 'tag', 'drop'
-                    assign circle = 'icon-circle--clay'
+                    assign circle = 'icon-circle--rust'
                   when 'sprout'
-                    assign circle = 'icon-circle--caramel'
+                    assign circle = 'icon-circle--espresso'
                   else
-                    assign circle = 'icon-circle--tan'
+                    assign circle = 'icon-circle--taupe'
                 endcase
               -%}
               <span class="icon-circle {{ circle }}">{% render 'icon', name: block.settings.icon, size: 24 %}</span>
@@ -75,7 +75,7 @@
 
   .multicolumn__list--bordered .multicolumn__item {
     border: 1px solid var(--color-border);
-    background-color: color-mix(in srgb, var(--color-background) 25%, #fff);
+    background-color: var(--color-surface);
   }
 
   .multicolumn__number {
@@ -93,7 +93,7 @@
   }
 
   .multicolumn__text {
-    color: color-mix(in srgb, var(--color-foreground) 88%, var(--color-background));
+    color: var(--color-foreground);
   }
 {% endstylesheet %}
 

@@ -4,23 +4,19 @@
    styles live in each section's {% stylesheet %} tag. */
 
 /* ---------- Brand palette ----------
-   Fixed brand colors from the logo and the product labels, used for small
-   accents (icon circles, badges, notices, shadows). Page colors come from the
-   color schemes instead. Navy is an accent only: keep it off large areas. */
+   The official brand colors (logo and labels). Use only these, white and
+   black: no tints or mixes. Page colors come from the color schemes; these
+   are for fixed accents. Small text is espresso; navy is an accent only and
+   stays off large areas. scripts/check-brand-colors.mjs enforces this. */
 :root {
-  --brand-espresso: #2f180b;
-  --brand-cream: #f0dfcc;
-  --brand-paper: #f8efe6;
-  --brand-caramel: #a87b5a;
-  --brand-tan: #cea382;
-  --brand-rust: #9c6352;
-  --brand-brick: #7f5143; /* rust, deepened so it reads as small text */
-  --brand-taupe: #887263;
-  --brand-taupe-ink: #6a594d;
-  --brand-navy: #253e4a;
-  --brand-terracotta: #ae6c51; /* matte terracotta */
-  --brand-clay: #c68769;
-  --shadow-rgb: 47, 24, 11;
+  --brand-tan: #cda381;
+  --brand-rust: #9b6452;
+  --brand-taupe: #887162;
+  --brand-navy: #263e4a;
+  --brand-caramel: #a77b5a;
+  --brand-espresso: #2e190c;
+  --brand-cream: #f0ddcc;
+  --shadow-rgb: 46, 25, 12; /* espresso, for shadows and overlays */
 }
 
 /* ---------- Reset ---------- */
@@ -342,7 +338,7 @@ h4,
   content: '';
   width: 1.75rem;
   height: 2px;
-  background-color: var(--brand-terracotta);
+  background-color: var(--brand-rust);
 }
 
 .eyebrow--plain {
@@ -428,9 +424,14 @@ h4,
     color 0.15s ease;
 }
 
+/* Hover swaps to the scheme's text color (rust buttons turn espresso) and
+   underlines the label, so it shows even where button and text match. */
 .button:hover {
-  background-color: color-mix(in srgb, var(--color-button) 86%, #000);
-  border-color: color-mix(in srgb, var(--color-button) 86%, #000);
+  background-color: var(--color-foreground);
+  border-color: var(--color-foreground);
+  color: var(--color-background);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .button--secondary {
@@ -440,8 +441,9 @@ h4,
 }
 
 .button--secondary:hover {
-  background-color: rgba(var(--color-foreground-rgb), 0.06);
+  background-color: var(--color-foreground);
   border-color: var(--color-foreground);
+  color: var(--color-background);
 }
 
 .button--small {
@@ -512,7 +514,7 @@ h4,
 }
 
 .icon-button:hover {
-  background-color: rgba(var(--color-foreground-rgb), 0.06);
+  background-color: var(--color-surface);
 }
 
 .icon-button--outline {
@@ -541,8 +543,8 @@ h4,
 }
 
 .badge--light {
-  background-color: #fff;
-  color: var(--brand-espresso);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
 }
 
 .badge--accent {
@@ -552,7 +554,8 @@ h4,
 
 .badge--info,
 .badge--success {
-  background-color: color-mix(in srgb, var(--brand-navy) 14%, #fff);
+  border: 1px solid var(--brand-navy);
+  background-color: #fff;
   color: var(--brand-navy);
 }
 
@@ -582,15 +585,15 @@ h4,
   width: 100%;
   min-height: 3.25rem;
   padding: 0.75rem 1.125rem;
-  border: 1.5px solid color-mix(in srgb, var(--color-border) 70%, var(--color-foreground) 30%);
+  border: 1.5px solid var(--brand-taupe);
   border-radius: var(--radius-input);
-  background-color: color-mix(in srgb, var(--color-background) 40%, #fff);
-  color: var(--color-foreground);
+  background-color: #fff;
+  color: var(--brand-espresso);
   font-size: 1rem;
 }
 
 .input::placeholder {
-  color: color-mix(in srgb, var(--color-muted) 80%, transparent);
+  color: var(--brand-taupe);
 }
 
 textarea.input {
@@ -650,13 +653,15 @@ select.input {
 }
 
 .form-message--success {
-  background-color: color-mix(in srgb, var(--brand-navy) 14%, #fff);
+  border: 1px solid var(--brand-navy);
+  background-color: #fff;
   color: var(--brand-navy);
 }
 
 .form-message--error {
-  background-color: color-mix(in srgb, var(--brand-clay) 28%, #fff);
-  color: var(--brand-brick);
+  border: 1px solid var(--brand-rust);
+  background-color: #fff;
+  color: var(--brand-rust);
 }
 
 /* ---------- Search form ---------- */
@@ -676,9 +681,10 @@ select.input {
     width: 100%;
     min-height: 3.5rem;
     padding: 0.75rem 1.25rem 0.75rem 3.25rem;
-    border: 1.5px solid var(--color-border);
+    border: 1.5px solid var(--brand-taupe);
     border-radius: 999px;
-    background-color: color-mix(in srgb, var(--color-background) 40%, #fff);
+    background-color: #fff;
+    color: var(--brand-espresso);
     font-size: 1.0625rem;
   }
 
@@ -689,7 +695,7 @@ select.input {
 }
 
 .card--bordered {
-  background-color: color-mix(in srgb, var(--color-background) 30%, #fff);
+  background-color: var(--color-surface);
   border: 1px solid var(--color-border);
 }
 
@@ -732,7 +738,7 @@ select.input {
 .media-well .placeholder-svg {
   width: 70%;
   height: 70%;
-  fill: rgba(var(--color-foreground-rgb), 0.25);
+  fill: var(--color-border);
 }
 
 .media-rounded {
@@ -785,7 +791,7 @@ select.input {
 
 .accordion__content {
   padding-bottom: 1.375rem;
-  color: color-mix(in srgb, var(--color-foreground) 88%, var(--color-background));
+  color: var(--color-foreground);
 }
 
 /* ---------- Review stars ---------- */
@@ -825,9 +831,10 @@ select.input {
   display: inline-flex;
   align-items: center;
   height: 3.5rem;
-  border: 1.5px solid color-mix(in srgb, var(--color-border) 70%, var(--color-foreground) 30%);
+  border: 1.5px solid var(--brand-taupe);
   border-radius: var(--radius-button);
-  background-color: color-mix(in srgb, var(--color-background) 40%, #fff);
+  background-color: #fff;
+  color: var(--brand-espresso);
 }
 
 .quantity__button {
@@ -948,27 +955,24 @@ select.input {
   height: 3.25rem;
   flex-shrink: 0;
   border-radius: 50%;
-  background-color: var(--icon-circle-bg, var(--color-surface));
+  background-color: var(--icon-circle-bg, var(--color-background));
   color: var(--icon-circle-fg, var(--color-accent));
 }
 
-.icon-circle--clay {
-  --icon-circle-bg: color-mix(in srgb, var(--brand-clay) 32%, #fff);
-  --icon-circle-fg: var(--brand-brick);
+/* Circles take the section background, so they stand out on cards. */
+.icon-circle--rust {
+  --icon-circle-fg: var(--brand-rust);
 }
 
 .icon-circle--navy {
-  --icon-circle-bg: color-mix(in srgb, var(--brand-navy) 16%, #fff);
   --icon-circle-fg: var(--brand-navy);
 }
 
-.icon-circle--tan {
-  --icon-circle-bg: color-mix(in srgb, var(--brand-tan) 42%, #fff);
-  --icon-circle-fg: #6e4c32;
+.icon-circle--taupe {
+  --icon-circle-fg: var(--brand-taupe);
 }
 
-.icon-circle--caramel {
-  --icon-circle-bg: color-mix(in srgb, var(--brand-caramel) 30%, #fff);
+.icon-circle--espresso {
   --icon-circle-fg: var(--brand-espresso);
 }
 

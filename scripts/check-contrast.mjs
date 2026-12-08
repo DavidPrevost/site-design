@@ -6,6 +6,12 @@ import { readFileSync } from 'node:fs';
 const TEXT_MIN = 4.5;
 const UI_MIN = 3;
 
+// Color pairs the owner approved even though they fall just short. Only these
+// exact colors are exempt: espresso text on the caramel label color is 4.46:1.
+const APPROVED_EXCEPTIONS = [{ fg: '#2E190C', bg: '#A77B5A' }];
+const isApproved = (fg, bg) =>
+  APPROVED_EXCEPTIONS.some((pair) => pair.fg === fg.toUpperCase() && pair.bg === bg.toUpperCase());
+
 // Shopify prefixes its JSON files with a /* ... */ comment.
 const raw = readFileSync(new URL('../config/settings_data.json', import.meta.url), 'utf8')
   .replace(/\/\*[\s\S]*?\*\//g, '')
@@ -36,6 +42,7 @@ const pairs = [
 ];
 
 const failures = [];
+const exceptions = [];
 const ids = Object.keys(schemes);
 if (ids.length === 0) failures.push('No color schemes found in config/settings_data.json');
 
@@ -45,10 +52,13 @@ for (const id of ids) {
     if (!colors[fg] || !colors[bg]) continue;
     const ratio = contrast(colors[fg], colors[bg]);
     const line = `${id}: ${fg} ${colors[fg]} on ${bg} ${colors[bg]} = ${ratio.toFixed(2)}:1 (min ${min})`;
-    if (ratio < min) failures.push(line);
+    if (ratio < min && isApproved(colors[fg], colors[bg])) exceptions.push(line);
+    else if (ratio < min) failures.push(line);
     else if (process.argv.includes('--verbose')) console.log(`ok   ${line}`);
   }
 }
+
+for (const line of exceptions) console.log(`approved exception  ${line}`);
 
 if (failures.length) {
   console.error('Contrast check failed:');

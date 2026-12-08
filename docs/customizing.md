@@ -5,44 +5,44 @@ Everything below is done in **Online Store → Themes → Customize**. Theme-wid
 
 ## Colors
 
-**Theme settings → Colors** holds seven color schemes. Every section has a *Color scheme* setting that picks one. The
-schemes are built from the logo and label colors.
+The site uses only the official brand colors, plus white and black. There are no lighter or darker variations of them.
 
-| Scheme | Background | Used for |
-|---|---|---|
-| Scheme 1 | Paper: a lighter tint of the label cream | Default for most pages |
-| Scheme 2 | Cream: the Advanced Hydration label | Alternating bands: trust row, story, key ingredients, FAQ |
-| Scheme 3 | Tan: the top bar of the logo | Newsletter and promotions |
-| Scheme 4 | Caramel: the Hypoallergenic label | Spare, for a feature band |
-| Scheme 5 | Clay: a matte terracotta from the label accents | The "Compare our creams" card |
-| Scheme 6 | Espresso: the cleanser label | Announcement bar, footer, affiliate band |
-| Scheme 7 | White | Plain white areas |
-
-Each scheme has eight colors: background, cards/image backgrounds, text, secondary text, links/labels, button, button
-label and borders.
-
-**Brand colors.** On-screen values, measured from the final label files:
+**Brand colors:**
 
 | Color | CMYK | Hex | Where it's used |
 |---|---|---|---|
-| Espresso | 55/72/78/77 | `#2F180B` | Text; the dark scheme |
-| Cream | 5/12/18/0 | `#F0DFCC` | Bands, product image backgrounds |
-| Caramel | 31/51/68/9 | `#A87B5A` | Scheme 4 |
-| Tan | 20/36/51/0 | `#CEA382` | Logo; scheme 3; links and buttons on dark backgrounds |
-| Rust | 33/62/67/16 | `#9C6352` | Logo; buttons |
-| Taupe | 44/51/59/15 | `#887263` | Logo |
-| Navy | 85/64/52/43 | `#253E4A` | Logo; small accents only (focus outlines, the mineral icon, small notices) |
+| Tan (logo) | 20/36/51/0 | `#CDA381` | Logo; tan sections; borders; buttons on espresso |
+| Rust (logo) | 33/62/67/16 | `#9B6452` | Logo; buttons; icons; review stars; large heading highlights |
+| Taupe (logo) | 44/51/59/15 | `#887162` | Logo; icons; form field borders |
+| Navy (logo) | 85/64/52/43 | `#263E4A` | Logo; small accents only (focus outlines, the mineral icon, small notices) |
+| Caramel (label) | 31/51/68/9 | `#A77B5A` | Caramel sections |
+| Espresso (label) | 55/72/78/77 | `#2E190C` | All text, links and small labels; dark sections |
+| Cream (label) | 5/12/18/0 | `#F0DDCC` | The page background |
+| White | | `#FFFFFF` | Alternating sections, cards, image backgrounds, form fields |
+| Black | | `#000000` | Panels inside dark sections |
 
-**Working colors** (derived from the brand colors so text stays readable):
-- Paper `#F8EFE6`: the default page background
-- Brick `#7F5143`: links and small accent text. Rust is slightly too light for small text.
-- Taupe ink `#6A594D`: secondary text
-- Matte terracotta `#AE6C51`: review stars and small rules. Clay `#C68769` (scheme 5) comes from the same label accents.
+**Rules the theme follows:**
+- **Small text** (body text, links, small labels) is **espresso**. Rust and taupe are too light to read as small text on
+  cream, so they're used for buttons, icons, stars, borders and large headings.
+- **Links** are underlined, so they stand out from the espresso text around them.
+- **Navy** is for small accents only. Keep it off backgrounds and large buttons.
+- **One approved exception:** espresso text on caramel measures 4.46:1, just under the usual 4.5:1 readability minimum.
 
-Keep navy off large areas such as section backgrounds or big buttons.
+**Theme settings → Colors** holds five color schemes. Every section has a *Color scheme* setting that picks one.
 
-The repository runs an automatic contrast check on the schemes, so if a color you pick in the editor makes text hard
-to read, the check flags it on GitHub.
+| Scheme | Background | Cards and image backgrounds | Buttons | Used for |
+|---|---|---|---|---|
+| Scheme 1 | Cream | White | Rust, white label | Default for most pages |
+| Scheme 2 | White | Cream | Rust, white label | Alternating bands: trust row, story, key ingredients, FAQ |
+| Scheme 3 | Tan | Cream | Espresso, cream label | Newsletter, the "Compare our creams" card |
+| Scheme 4 | Caramel | Cream | Espresso, cream label | Spare, for a feature band |
+| Scheme 6 | Espresso | Black | Tan, espresso label | Announcement bar, footer, affiliate band |
+
+Hovering a button turns it to the scheme's text color and underlines its label.
+
+**Two automatic checks run on GitHub.** If a color picked in the editor breaks the rules, they flag it:
+- The contrast check catches text that's hard to read.
+- The brand check catches any color outside the palette above.
 
 ## Fonts
 

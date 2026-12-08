@@ -13,7 +13,7 @@
         "image": "",
         "image_position": "object-position: center center",
         "show_arch": true,
-        "arch_color": "#CEA382",
+        "arch_color": "#CDA381",
         "featured_product": "ultra-mineral-facial-cleanser",
         "product_label": "Where it began",
         "color_scheme": "scheme-1",
@@ -28,7 +28,7 @@
           "type": "item",
           "settings": {
             "icon": "mineral",
-            "icon_color": "#253E4A",
+            "icon_color": "#263E4A",
             "title": "Mineral enriched",
             "text": "Our magnesium mineral signature"
           }
@@ -37,7 +37,7 @@
           "type": "item",
           "settings": {
             "icon": "leaf",
-            "icon_color": "#9C6352",
+            "icon_color": "#9B6452",
             "title": "100% natural ingredients",
             "text": "Plant and earth ingredients"
           }
@@ -46,7 +46,7 @@
           "type": "item",
           "settings": {
             "icon": "flag",
-            "icon_color": "#9C6352",
+            "icon_color": "#9B6452",
             "title": "Made in the USA",
             "text": "By hand, in small batches"
           }
@@ -55,7 +55,7 @@
           "type": "item",
           "settings": {
             "icon": "shield",
-            "icon_color": "#6A594D",
+            "icon_color": "#887162",
             "title": "Gentle formulas",
             "text": "Hypoallergenic, nut-free option"
           }

@@ -21,7 +21,7 @@ only reads its settings once, so the theme swaps in a fresh copy for the new siz
 
 - **Show reviews:** switches every review placement on or off, for example if the service is down for maintenance.
 - **Widget script URL:** leave as `https://reviews.teraclay.com/widget.js`.
-- **Star color:** clay `#B5694C` by default.
+- **Star color:** rust `#9B6452` by default.
 - **Share theme colors with the reviews service:** sends your button colors, star color and logo to the reviews
   service. It uses them for its emails and hosted pages. The widget itself is styled by the theme either way.
   - The service's brand import only accepts plain hex colors and a logo hosted on Shopify's CDN, which is what the theme

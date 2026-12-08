@@ -70,11 +70,11 @@ In **Online Store → Themes → Customize → Theme settings**:
   "Legacy"). The theme's account icon uses them, and the theme doesn't include the old account page templates.
 - [ ] **Checkout branding:** go to **Settings → Checkout → Customize** and use:
   - Logo: the strata mark with the name
-  - Main background: `#F8EFE6` (paper)
-  - Order summary background: `#F0DFCC` (cream)
-  - Buttons: `#9C6352` (rust)
-  - Accents and links: `#7F5143` (brick)
-  - Text: `#2F180B` (espresso)
+  - Main background: `#F0DDCC` (cream)
+  - Order summary background: `#FFFFFF` (white)
+  - Buttons: `#9B6452` (rust)
+  - Accents and links: `#2E190C` (espresso)
+  - Text: `#2E190C` (espresso)
   - Fonts: Jost for headings and Karla for body, if the editor offers them. Otherwise pick the closest plain sans-serif.
 - [ ] **Search and social sharing:** in **Online Store → Preferences**, set:
   - the home page title and meta description

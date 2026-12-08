@@ -9,23 +9,27 @@ What remains is on the owner's side:
 - Work through `docs/launch-checklist.md`.
 
 ## Brand refresh (2026-12-08)
-The owner updated the logo colors and supplied the final print labels. The theme was recolored to match them, replacing
-the earlier peach/denim/kiln palette described further down.
-- **Colors:** screen values were measured from the label files; CMYK sources are in `docs/customizing.md`.
-  - Logo, top to bottom: tan `#CEA382`, rust `#9C6352`, taupe `#887263`, navy `#253E4A`. Navy is for small accents
-    only.
-  - Label primaries: espresso `#2F180B`, cream `#F0DFCC`, caramel `#A87B5A`.
-  - Derived for readable text: paper `#F8EFE6` (page background), brick `#7F5143` (links), taupe ink `#6A594D`
-    (secondary text).
-  - Matte terracotta from the label accents: `#AE6C51` (stars), clay `#C68769` (scheme 5).
-- **Schemes:** 1 Paper, 2 Cream, 3 Tan, 4 Caramel, 5 Clay, 6 Espresso, 7 White. All pass `npm run contrast`.
-- **Brand details:**
-  - The wordmark is uppercase and widely spaced, like the labels.
+The owner updated the logo colors, supplied the final print labels, then gave the official hex codes. These are the only
+colors the theme uses, plus white and black. There are no tints, mixes or derived shades.
+- **Logo:** tan `#CDA381`, rust `#9B6452`, taupe `#887162`, navy `#263E4A`. Navy is for small accents only.
+- **Labels:** caramel `#A77B5A`, espresso `#2E190C`, cream `#F0DDCC`.
+- **The owner's decisions:**
+  - Small text (body, links, small labels) is espresso, and links are underlined.
+  - Rust is for buttons, icons, stars and large heading highlights; taupe for icons and form borders.
+  - Espresso on caramel (4.46:1) is an approved exception.
+  - Secondary label colors are not used.
+  - The page background is the exact label cream.
+- **Schemes:** 1 Cream (default), 2 White, 3 Tan, 4 Caramel, 6 Espresso.
+- **Guards:**
+  - `npm run brand` fails on any color outside the palette or on a `color-mix()`.
+  - `npm run contrast` allows only the caramel exception. Both run in CI.
+- **Brand details from the labels:**
+  - The wordmark is uppercase and widely spaced.
   - The home trust row mirrors the label badges: Mineral enriched, 100% natural ingredients, Made in the USA.
   - Hero copy is taken from the label statement.
-  - The placeholder bottles carry the label colors.
   - The FAQ says "no added fragrance".
-- **Docs:** ingredient lists and sizes in the guides now follow the labels.
+  - The placeholder bottles carry the label colors.
+- **Docs:** ingredient lists and sizes follow the labels.
 
 ## Context
 teraclay.com sells natural mineral skincare. It runs the paid "Trademark" theme (v1.7.3, jQuery-era, with leftover broken Yotpo

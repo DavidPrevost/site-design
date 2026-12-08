@@ -16,11 +16,11 @@
     when 'mineral'
       assign circle = 'icon-circle--navy'
     when 'drop'
-      assign circle = 'icon-circle--clay'
+      assign circle = 'icon-circle--rust'
     when 'sprout'
-      assign circle = 'icon-circle--caramel'
+      assign circle = 'icon-circle--espresso'
     else
-      assign circle = 'icon-circle--tan'
+      assign circle = 'icon-circle--taupe'
   endcase
   if url != blank
     assign tag = 'a'
@@ -66,7 +66,7 @@
   }
 
   .ingredient-card--white {
-    background-color: color-mix(in srgb, var(--color-background) 25%, #fff);
+    background-color: #fff;
     border: 1px solid var(--color-border);
   }
 

@@ -14,6 +14,7 @@ A custom Online Store 2.0 theme for [teraclay.com](https://www.teraclay.com), bu
 npm install        # installs the Shopify CLI locally
 npm run check      # Theme Check (runs offline, no store login needed)
 npm run contrast   # checks text/background contrast of the default color schemes
+npm run brand      # fails if the theme uses any color outside the brand palette
 npm run dev        # live preview against a store (needs a store login)
 ```
 

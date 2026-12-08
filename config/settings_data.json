@@ -3,86 +3,62 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "background": "#F8EFE6",
-          "surface": "#F0DFCC",
-          "text": "#2F180B",
-          "text_muted": "#6A594D",
-          "accent": "#7F5143",
-          "button": "#9C6352",
+          "background": "#F0DDCC",
+          "surface": "#FFFFFF",
+          "text": "#2E190C",
+          "text_muted": "#2E190C",
+          "accent": "#2E190C",
+          "button": "#9B6452",
           "button_label": "#FFFFFF",
-          "border": "#E3D0BC"
+          "border": "#CDA381"
         }
       },
       "scheme-2": {
         "settings": {
-          "background": "#F0DFCC",
-          "surface": "#F8EFE6",
-          "text": "#2F180B",
-          "text_muted": "#6A594D",
-          "accent": "#7F5143",
-          "button": "#9C6352",
+          "background": "#FFFFFF",
+          "surface": "#F0DDCC",
+          "text": "#2E190C",
+          "text_muted": "#2E190C",
+          "accent": "#2E190C",
+          "button": "#9B6452",
           "button_label": "#FFFFFF",
-          "border": "#DCC5AE"
+          "border": "#CDA381"
         }
       },
       "scheme-3": {
         "settings": {
-          "background": "#CEA382",
-          "surface": "#E2C8B4",
-          "text": "#2F180B",
-          "text_muted": "#4E3121",
-          "accent": "#2F180B",
-          "button": "#2F180B",
-          "button_label": "#F0DFCC",
-          "border": "#B18A6D"
+          "background": "#CDA381",
+          "surface": "#F0DDCC",
+          "text": "#2E190C",
+          "text_muted": "#2E190C",
+          "accent": "#2E190C",
+          "button": "#2E190C",
+          "button_label": "#F0DDCC",
+          "border": "#A77B5A"
         }
       },
       "scheme-4": {
         "settings": {
-          "background": "#A87B5A",
-          "surface": "#BE9C83",
-          "text": "#23110A",
-          "text_muted": "#23110A",
-          "accent": "#23110A",
-          "button": "#2F180B",
-          "button_label": "#F0DFCC",
-          "border": "#8F6648"
-        }
-      },
-      "scheme-5": {
-        "settings": {
-          "background": "#C68769",
-          "surface": "#DDB7A5",
-          "text": "#2F180B",
-          "text_muted": "#2F180B",
-          "accent": "#2F180B",
-          "button": "#2F180B",
-          "button_label": "#F0DFCC",
-          "border": "#AF765B"
+          "background": "#A77B5A",
+          "surface": "#F0DDCC",
+          "text": "#2E190C",
+          "text_muted": "#2E190C",
+          "accent": "#2E190C",
+          "button": "#2E190C",
+          "button_label": "#F0DDCC",
+          "border": "#CDA381"
         }
       },
       "scheme-6": {
         "settings": {
-          "background": "#2F180B",
-          "surface": "#432819",
-          "text": "#F0DFCC",
-          "text_muted": "#CEA382",
-          "accent": "#CEA382",
-          "button": "#CEA382",
-          "button_label": "#2F180B",
-          "border": "#4C3628"
-        }
-      },
-      "scheme-7": {
-        "settings": {
-          "background": "#FFFFFF",
-          "surface": "#F8EFE6",
-          "text": "#2F180B",
-          "text_muted": "#6A594D",
-          "accent": "#7F5143",
-          "button": "#9C6352",
-          "button_label": "#FFFFFF",
-          "border": "#E3D0BC"
+          "background": "#2E190C",
+          "surface": "#000000",
+          "text": "#F0DDCC",
+          "text_muted": "#CDA381",
+          "accent": "#CDA381",
+          "button": "#CDA381",
+          "button_label": "#2E190C",
+          "border": "#887162"
         }
       }
     },

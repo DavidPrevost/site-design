@@ -5,7 +5,7 @@ on:
 
 jobs:
   check:
-    name: Theme Check and contrast
+    name: Theme Check, contrast and brand colors
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,3 +18,5 @@ jobs:
         run: npx shopify theme check --fail-level error
       - name: Color contrast of default schemes
         run: npm run contrast
+      - name: Only brand colors in the theme
+        run: npm run brand

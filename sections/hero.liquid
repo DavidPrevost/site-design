@@ -52,7 +52,7 @@
         {%- endif -%}
         {%- if section.settings.chip_2_title != blank -%}
           <div class="hero__chip hero__chip--bottom">
-            <span class="icon-circle icon-circle--clay">{% render 'icon', name: 'tag', size: 20 %}</span>
+            <span class="icon-circle icon-circle--rust">{% render 'icon', name: 'tag', size: 20 %}</span>
             <span><strong>{{ section.settings.chip_2_title | escape }}</strong><br><span class="hero__chip-muted">{{ section.settings.chip_2_text | escape }}</span></span>
           </div>
         {%- endif -%}
@@ -176,7 +176,7 @@
     font-weight: var(--font-body-weight-bold);
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--brand-taupe-ink);
+    color: var(--brand-espresso);
   }
 
   .hero__product-title {
@@ -248,11 +248,11 @@
 
   .hero__chip-text em {
     font-style: normal;
-    color: var(--brand-brick);
+    color: var(--brand-espresso);
   }
 
   .hero__chip-muted {
-    color: var(--brand-taupe-ink);
+    color: var(--brand-espresso);
   }
 
   @media (max-width: 749px) {
@@ -343,7 +343,7 @@
       "default": "object-position: center center"
     },
     { "type": "checkbox", "id": "show_arch", "label": "Show arch shape behind the image", "default": true },
-    { "type": "color", "id": "arch_color", "label": "Arch color", "default": "#CEA382" },
+    { "type": "color", "id": "arch_color", "label": "Arch color", "default": "#CDA381" },
     {
       "type": "header",
       "content": "Featured product card"

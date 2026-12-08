@@ -49,7 +49,7 @@
 
     --logo-height: {{ settings.logo_height }}px;
     --star-color: {{ settings.reviews_star_color }};
-    --focus-color: #253E4A;
+    --focus-color: #263E4A;
   }
 
   {% for scheme in settings.color_schemes %}
@@ -63,10 +63,8 @@
     -%}
     {{ selector }} {
       --color-background: {{ s.background }};
-      --color-background-rgb: {{ s.background.red }}, {{ s.background.green }}, {{ s.background.blue }};
       --color-surface: {{ s.surface }};
       --color-foreground: {{ s.text }};
-      --color-foreground-rgb: {{ s.text.red }}, {{ s.text.green }}, {{ s.text.blue }};
       --color-muted: {{ s.text_muted }};
       --color-accent: {{ s.accent }};
       --color-button: {{ s.button }};
