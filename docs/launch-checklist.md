@@ -31,8 +31,10 @@ In **Online Store → Navigation**:
 - [ ] Fill in the product fields and ingredient entries ([custom-data.md](custom-data.md)). Then delete the **Product
   details** tab and the `__tab1:` tags.
 - [ ] Replace each product's description with the short version in custom-data.md.
-- [ ] Sizes and prices for the new pumps: rename the variant option values (currently "4.5 oz jar" / "2.2 oz jar") and
-  update prices, SKUs and weights.
+- [ ] Sizes and prices for the new packaging. The variants still say "4.5 oz jar" / "2.2 oz jar" (creams) and "8.4 oz
+  bottle" (cleanser). The new labels say **50 ml / 1.7 oz** for both creams and **175 ml / 6 oz** for the cleanser.
+  Update the option values, prices, SKUs and weights. If a product now comes in one size, delete its other variants:
+  the size picker hides itself, and its product cards get a quick-add button.
 - [ ] Images: until real photos exist, you can upload the illustrations from `design/placeholders/` as each product's
   first image (`bottle-cream-hypo.png`, `bottle-cream-hydra.png`, `bottle-wash.png`). They show the new packaging;
   the current photos show the old jars.
@@ -44,12 +46,10 @@ In **Online Store → Navigation**:
   - `/collections/multi-piece-sets` → `/collections/skincare`
   - each retired product's URL → the closest current product
 - [ ] **Check the claims** against the final formulas and labels:
-  - The home page says the products are "built on clays and minerals". None of the current ingredient lists includes
-    clay.
-  - The current Hypoallergenic Facial Cream list has no mineral in it, but the announcement bar, footer and home hero
-    describe the whole range as "mineral enriched".
-  - Adjust the copy to match (Theme editor → the Hero and *The collection* sections on the home page, the announcement
-    bar, the footer's brand block).
+  - The Hypoallergenic Facial Cream label carries the "Mineral Enriched" badge, but its ingredient list has no mineral.
+    The announcement bar, footer and home page also describe the whole range as "mineral enriched".
+  - If the formula has no mineral, adjust the copy (Theme editor → the announcement bar, the footer's brand block, and
+    the Hero, trust row and *The collection* sections on the home page).
 
 ## 4. Theme settings
 
@@ -70,10 +70,11 @@ In **Online Store → Themes → Customize → Theme settings**:
   "Legacy"). The theme's account icon uses them, and the theme doesn't include the old account page templates.
 - [ ] **Checkout branding:** go to **Settings → Checkout → Customize** and use:
   - Logo: the strata mark with the name
-  - Main background: `#FBF6F0` (cream)
-  - Order summary background: `#F4EBE1` (linen)
-  - Buttons and accents: `#9E5439` (kiln)
-  - Text: `#3B2E25` (umber)
+  - Main background: `#F8EFE6` (paper)
+  - Order summary background: `#F0DFCC` (cream)
+  - Buttons: `#9C6352` (rust)
+  - Accents and links: `#7F5143` (brick)
+  - Text: `#2F180B` (espresso)
   - Fonts: Jost for headings and Karla for body, if the editor offers them. Otherwise pick the closest plain sans-serif.
 - [ ] **Search and social sharing:** in **Online Store → Preferences**, set:
   - the home page title and meta description
@@ -81,22 +82,14 @@ In **Online Store → Themes → Customize → Theme settings**:
 - [ ] **Old reviews app:** the current theme still has the Yotpo reviews app embed switched on. Nothing in the new theme
   uses Yotpo. If you no longer use it, uninstall the app under **Settings → Apps**.
 
-## 6. Domain
+## 6. Domain (done)
 
-Today `www.teraclay.com` is parked at Squarespace and forwards to `teraclay.myshopify.com`. Shoppers see the myshopify
-address, and search engines index it. To serve the store on your own domain:
+`teraclay.com` is connected to Shopify and is the primary domain. `www.teraclay.com` and the old
+`teraclay.myshopify.com` address redirect to it. The reviews server already accepts all three addresses, so nothing
+here needs doing for the launch.
 
-1. [ ] **First,** add `https://www.teraclay.com` and `https://teraclay.com` to `STOREFRONT_ORIGIN` on the reviews
-   server and restart it. Otherwise reviews stop loading after the switch ([reviews.md](reviews.md#when-you-change-domains)).
-2. [ ] In Shopify, **Settings → Domains → Connect existing domain**, and enter `www.teraclay.com`.
-3. [ ] At Squarespace (the DNS host), remove the forwarding and set the records Shopify shows. Usually:
-   - `A` record for `@` → `23.227.38.65`
-   - `CNAME` for `www` → `shops.myshopify.com`
-4. [ ] Once Shopify shows the domain as connected, set `www.teraclay.com` as the **primary domain**.
-5. [ ] Test an affiliate link, `promo.teraclay.com/SOMECODE`. It should land on `www.teraclay.com` with the discount
-   banner.
-
-This can happen before or after the theme launch. They don't depend on each other.
+After launch, test an affiliate link (`promo.teraclay.com/SOMECODE`). It should land on `teraclay.com` with the
+discount banner.
 
 ## 7. Test the preview
 

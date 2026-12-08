@@ -3,86 +3,86 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "background": "#FBF6F0",
-          "surface": "#F4EBE1",
-          "text": "#3B2E25",
-          "text_muted": "#6A5E4D",
-          "accent": "#9E5439",
-          "button": "#9E5439",
+          "background": "#F8EFE6",
+          "surface": "#F0DFCC",
+          "text": "#2F180B",
+          "text_muted": "#6A594D",
+          "accent": "#7F5143",
+          "button": "#9C6352",
           "button_label": "#FFFFFF",
-          "border": "#E8DCCF"
+          "border": "#E3D0BC"
         }
       },
       "scheme-2": {
         "settings": {
-          "background": "#F2E7DC",
-          "surface": "#FBF6F0",
-          "text": "#3B2E25",
-          "text_muted": "#6A5E4D",
-          "accent": "#9E5439",
-          "button": "#9E5439",
+          "background": "#F0DFCC",
+          "surface": "#F8EFE6",
+          "text": "#2F180B",
+          "text_muted": "#6A594D",
+          "accent": "#7F5143",
+          "button": "#9C6352",
           "button_label": "#FFFFFF",
-          "border": "#D8C8B8"
+          "border": "#DCC5AE"
         }
       },
       "scheme-3": {
         "settings": {
-          "background": "#FFD6B3",
-          "surface": "#FFEBDB",
-          "text": "#3B2E25",
-          "text_muted": "#4A3B30",
-          "accent": "#3B2E25",
-          "button": "#3B2E25",
-          "button_label": "#FFF8F2",
-          "border": "#E3A987"
+          "background": "#CEA382",
+          "surface": "#E2C8B4",
+          "text": "#2F180B",
+          "text_muted": "#4E3121",
+          "accent": "#2F180B",
+          "button": "#2F180B",
+          "button_label": "#F0DFCC",
+          "border": "#B18A6D"
         }
       },
       "scheme-4": {
         "settings": {
-          "background": "#F5DDD3",
-          "surface": "#FBF6F0",
-          "text": "#3B2E25",
-          "text_muted": "#4A3B30",
-          "accent": "#3B2E25",
-          "button": "#9E5439",
-          "button_label": "#FFFFFF",
-          "border": "#E3BFB2"
+          "background": "#A87B5A",
+          "surface": "#BE9C83",
+          "text": "#23110A",
+          "text_muted": "#23110A",
+          "accent": "#23110A",
+          "button": "#2F180B",
+          "button_label": "#F0DFCC",
+          "border": "#8F6648"
         }
       },
       "scheme-5": {
         "settings": {
-          "background": "#E1E8EB",
-          "surface": "#FFFFFF",
-          "text": "#22343B",
-          "text_muted": "#33474F",
-          "accent": "#33474F",
-          "button": "#4A6470",
-          "button_label": "#FFFFFF",
-          "border": "#C5D2D7"
+          "background": "#C68769",
+          "surface": "#DDB7A5",
+          "text": "#2F180B",
+          "text_muted": "#2F180B",
+          "accent": "#2F180B",
+          "button": "#2F180B",
+          "button_label": "#F0DFCC",
+          "border": "#AF765B"
         }
       },
       "scheme-6": {
         "settings": {
-          "background": "#3B2E25",
-          "surface": "#4A3B30",
-          "text": "#FBF6F0",
-          "text_muted": "#E9DCCD",
-          "accent": "#FFD6B3",
-          "button": "#FFD6B3",
-          "button_label": "#3B2E25",
-          "border": "#5A4A3E"
+          "background": "#2F180B",
+          "surface": "#432819",
+          "text": "#F0DFCC",
+          "text_muted": "#CEA382",
+          "accent": "#CEA382",
+          "button": "#CEA382",
+          "button_label": "#2F180B",
+          "border": "#4C3628"
         }
       },
       "scheme-7": {
         "settings": {
           "background": "#FFFFFF",
-          "surface": "#F4EBE1",
-          "text": "#3B2E25",
-          "text_muted": "#6A5E4D",
-          "accent": "#9E5439",
-          "button": "#9E5439",
+          "surface": "#F8EFE6",
+          "text": "#2F180B",
+          "text_muted": "#6A594D",
+          "accent": "#7F5143",
+          "button": "#9C6352",
           "button_label": "#FFFFFF",
-          "border": "#E8DCCF"
+          "border": "#E3D0BC"
         }
       }
     },

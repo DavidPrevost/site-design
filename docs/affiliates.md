@@ -87,13 +87,13 @@ In the affiliate admin, go to **Branding**, choose custom colors, and enter:
 
 | Portal field | Color | Hex |
 |---|---|---|
-| Primary | Kiln | `#9E5439` |
+| Primary | Rust | `#9C6352` |
 | Primary text | White | `#FFFFFF` |
-| Accent / links | Denim | `#4A6470` |
-| Background | Cream | `#FBF6F0` |
+| Accent / links | Brick | `#7F5143` |
+| Background | Paper | `#F8EFE6` |
 | Cards | White | `#FFFFFF` |
-| Body text | Umber | `#3B2E25` |
-| Borders | Linen | `#E8DCCF` |
+| Body text | Espresso | `#2F180B` |
+| Borders | Light tan | `#E3D0BC` |
 
 Upload the strata mark (`design/brand/teraclay-mark.png` in this repository) as the logo.
 

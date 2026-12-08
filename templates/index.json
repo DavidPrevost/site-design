@@ -5,7 +5,7 @@
       "settings": {
         "eyebrow": "Mineral enriched · 100% natural",
         "heading": "Straight from the earth.",
-        "text": "<p>A face wash and two face creams, built on clays and minerals. Simple skincare, made by an engineer and adventurer who wanted nothing synthetic on his skin.</p>",
+        "text": "<p>Simple, natural ingredients that work with your skin instead of against it. A face wash and two face creams, made by hand in small batches here in the USA.</p>",
         "button_1_label": "Shop all",
         "button_1_link": "/collections/all",
         "button_2_label": "Our story",
@@ -13,7 +13,7 @@
         "image": "",
         "image_position": "object-position: center center",
         "show_arch": true,
-        "arch_color": "#FFD6B3",
+        "arch_color": "#CEA382",
         "featured_product": "ultra-mineral-facial-cleanser",
         "product_label": "Where it began",
         "color_scheme": "scheme-1",
@@ -24,48 +24,48 @@
     "trust": {
       "type": "icon-row",
       "blocks": {
-        "natural": {
-          "type": "item",
-          "settings": {
-            "icon": "leaf",
-            "icon_color": "#9E5439",
-            "title": "100% natural",
-            "text": "Plant and earth ingredients"
-          }
-        },
         "mineral": {
           "type": "item",
           "settings": {
             "icon": "mineral",
-            "icon_color": "#4A6470",
+            "icon_color": "#253E4A",
             "title": "Mineral enriched",
             "text": "Our magnesium mineral signature"
+          }
+        },
+        "natural": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "#9C6352",
+            "title": "100% natural ingredients",
+            "text": "Plant and earth ingredients"
+          }
+        },
+        "usa": {
+          "type": "item",
+          "settings": {
+            "icon": "flag",
+            "icon_color": "#9C6352",
+            "title": "Made in the USA",
+            "text": "By hand, in small batches"
           }
         },
         "gentle": {
           "type": "item",
           "settings": {
             "icon": "shield",
-            "icon_color": "#9E5439",
+            "icon_color": "#6A594D",
             "title": "Gentle formulas",
             "text": "Hypoallergenic, nut-free option"
-          }
-        },
-        "clean": {
-          "type": "item",
-          "settings": {
-            "icon": "check",
-            "icon_color": "#6A5E4D",
-            "title": "Clean labels",
-            "text": "No parabens, sulfates, silicones"
           }
         }
       },
       "block_order": [
-        "natural",
         "mineral",
-        "gentle",
-        "clean"
+        "natural",
+        "usa",
+        "gentle"
       ],
       "settings": {
         "color_scheme": "scheme-2",

@@ -53,32 +53,35 @@ block to the *Product comparison* section with that key.
 
 ## 3. Suggested values
 
-These come from the new design and your current product pages. The copy is lightly edited:
+Ingredient lists, sizes and skin types come from the final print labels. The rest comes from the new design and your
+old product pages, lightly edited:
 - Routine wording ("after cleansing and toning", links to discontinued products) is gone.
 - Two claims that read like medical claims are softened: "antibacterial and antifungal" and "stimulates cell
   regeneration".
 
-Check everything against your labels before publishing.
+Sizes on the labels: **50 ml / 1.7 oz** for each cream and **175 ml / 6 oz** for the cleanser (set these as the
+products' variants, not in these fields).
 
 ### Hypoallergenic Facial Cream
 
 | Field | Value |
 |---|---|
 | Description (the product's main description) | A facial moisturizer for all sensitive skin types. It absorbs quickly without a greasy feel, and it's designed not to promote acne. |
-| Label | Sensitive skin · Fragrance free |
+| Label | Sensitive skin · No added fragrance |
 | Best for | Sensitive skin |
-| Badges | Hypoallergenic · Nut free · Fragrance free · Paraben free |
-| Key features | • Hypoallergenic, nut free and fragrance free<br>• For all sensitive skin types<br>• Designed not to promote acne<br>• Absorbs quickly with no greasy feel<br>• 100% natural ingredients: no parabens, silicones or sulfates |
+| Badges | Hypoallergenic · Nut free · No added fragrance · Paraben free |
+| Key features | • Hypoallergenic and nut free, with no added fragrance<br>• For all sensitive skin types<br>• Designed not to promote acne<br>• Absorbs quickly with no greasy feel<br>• 100% natural ingredients: no parabens, silicones or sulfates |
 | How to use | Apply a small amount to your fingertips and massage onto clean skin in circular motions. Use morning or night, as often as your skin needs. |
-| Full ingredients | Water, Rice Bran Oil, Natural Vegetable Emulsifying Wax, Vegetable Glycerin, Vegetable Stearic Acid, Silver Dihydrogen Citrate, Citric Acid (plant based preservative), Potassium Sorbate (plant based preservative). |
+| Full ingredients | Water, Rice Bran Oil, Natural Emulsifying Wax, Vegetable Glycerin, Vegetable Stearic Acid, Silver Dihydrogen Citrate, Citric Acid, Potassium Sorbate |
 | Key ingredients | Rice bran oil |
-| Made without | Nuts · Fragrance · Parabens · Silicones · Sulfates |
+| Made without | Nuts · Added fragrance · Parabens · Silicones · Sulfates |
 | Feel | Absorbs quickly, no greasy finish |
-| Scent | None (fragrance free) |
-| Pairing note | Nut and fragrance free, for sensitive skin. Absorbs quickly with no greasy finish. |
+| Scent | None added |
+| Pairing note | Nut free with no added fragrance, for sensitive skin. Absorbs quickly with no greasy finish. |
 
-**Please check:** this ingredient list has no mineral in it. If the new formula still doesn't, remove "Mineral enriched"
-wherever it describes this cream.
+**Please check:** the label carries the "Mineral Enriched" badge, but its ingredient list has no mineral in it. If the
+formula really has none, leave "Mineral enriched" off this cream's fields, and check the site-wide wording
+([launch-checklist.md](launch-checklist.md)).
 
 ### Advanced Hydration Facial Cream
 
@@ -88,19 +91,17 @@ wherever it describes this cream.
 | Label | Dry to normal skin · Light coconut essence |
 | Best for | Dry to normal skin |
 | Badges | Mineral enriched · Silicone free · Paraben free · GMO free |
-| Key features | • Enriched with magnesium mineral to help skin hold on to moisture<br>• Shea butter, coconut oil, olive squalene, sodium hyaluronate and allantoin<br>• Leaves skin feeling soft and smooth<br>• Light coconut essence<br>• 100% natural ingredients: no silicones, parabens or GMOs |
+| Key features | • Enriched with magnesium mineral to help skin hold on to moisture<br>• Shea butter, coconut oil, olive squalene, hyaluronic acid and allantoin<br>• Leaves skin feeling soft and smooth<br>• Light coconut essence<br>• 100% natural ingredients: no silicones, parabens or GMOs |
 | How to use | Apply a small amount to your fingertips and massage onto clean skin in circular motions. Use day or night as needed. |
-| Full ingredients | Water, Aloe Vera Whole Leaf Juice, Shea Butter, Fractionated Coconut Oil, Olive Squalene, Vegetable Glycerin, Vegetable Emulsifying Wax, Vegetable Stearic Acid, Sodium Hyaluronate (2%), Allantoin, Pea Extract, DL-Panthenol (Pro-Vitamin B5), Safflower Oil, MSM, Green Tea Extract, Magnesium Chloride, Natural Fragrance, Silver Dihydrogen Citrate, Citric Acid (plant derived preservative), Potassium Sorbate (plant derived preservative). |
-| Key ingredients | Magnesium mineral · Shea butter · Coconut oil · Olive squalene · Allantoin · Sodium hyaluronate |
+| Full ingredients | Water, Aloe Vera Whole Leaf Juice, Shea Butter, Coconut Oil, Olive Squalene, Vegetable Glycerin, Natural Vegetable Emulsifying Wax, Vegetable Stearic Acid, Hyaluronic Acid, Allantoin, Pea Extract, Magnesium Chloride, Natural Fragrance, Silver Dihydrogen Citrate, Citric Acid, Potassium Sorbate |
+| Key ingredients | Magnesium mineral · Shea butter · Coconut oil · Olive squalene · Allantoin · Hyaluronic acid |
 | Made without | Silicones · Parabens · GMOs |
 | Feel | Rich moisture for dry, cold-weather skin |
 | Scent | Light coconut essence |
 | Pairing note | Richer moisture with shea butter and coconut oil, for skin that runs dry. |
 
-**Please check:**
-- The current page spells it "DL Panthenlol (Pro-Vitamin B)". The list above corrects it to "DL-Panthenol (Pro-Vitamin
-  B5)". Match whatever your label says.
-- The list includes Natural Fragrance, so make sure "Light coconut essence" describes the scent accurately.
+**Please check:** the list includes Natural Fragrance, so make sure "Light coconut essence" describes the scent
+accurately.
 
 ### Ultra Mineral Facial Cleanser
 
@@ -112,7 +113,7 @@ wherever it describes this cream.
 | Badges | Mineral enriched · Sulfate free · Paraben free · Silicone free |
 | Key features | • Cleans dirt, sweat and excess oil without stripping skin's natural oils<br>• Enriched with magnesium mineral<br>• Leaves skin feeling hydrated and smooth<br>• 100% natural ingredients: no sulfates, parabens, silicones or GMOs |
 | How to use | Squeeze a generous amount into your hands and massage onto damp skin in circular motions, avoiding the eye area. Rinse well, or wipe away with a damp washcloth. |
-| Full ingredients | Water (Aqua), Organic Sunflower Oil, Organic Coconut Oil, Organic Olive Oil, Organic Vegetable Glycerin, Potassium Hydroxide, Magnesium Chloride, Potassium Citrate (vegetable derived), Citric Acid (fruit derived), Natural Fragrance. |
+| Full ingredients | Water, Organic Sunflower Oil, Organic Coconut Oil, Organic Olive Oil, Organic Vegetable Glycerin, Potassium Hydroxide, Magnesium Chloride, Potassium Citrate, Citric Acid, Natural Fragrance |
 | Key ingredients | Magnesium mineral · Coconut oil · Sunflower oil · Olive oil |
 | Made without | Sulfates · Parabens · Silicones · GMOs |
 | Feel | Rinses clean without a tight, dry feel |
@@ -133,7 +134,7 @@ potassium hydroxide is usually alkaline, so only use a pH claim if you've tested
 | Olive oil (`olive-oil`) | drop | Extra virgin, organic | Packed with antioxidants and hydrating squalene. |
 | Sunflower oil (`sunflower-oil`) | leaf | Organic sunflower seeds | High in linoleic acid and vitamin E to protect and moisturize. |
 | Allantoin (`allantoin`) | sprout | Root of the comfrey plant | Softens, protects and soothes skin. |
-| Sodium hyaluronate (`sodium-hyaluronate`) | drop | Plant derived | A humectant that helps skin retain moisture. |
+| Hyaluronic acid (`hyaluronic-acid`) | drop | Plant derived | A humectant that helps skin retain moisture. |
 | Rice bran oil (`rice-bran-oil`) | leaf | Outer layer of brown rice | A nut-free moisturizing oil, gentle enough for sensitive skin. |
 
 The Ingredients page lists every entry and adds "Found in" links to the products whose **Key ingredients** include it.

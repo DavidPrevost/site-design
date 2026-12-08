@@ -20,7 +20,7 @@
           "type": "question",
           "settings": {
             "heading": "Which face cream should I choose?",
-            "content": "<p>The Hypoallergenic Facial Cream is for sensitive skin: it’s nut free and fragrance free. The Advanced Hydration Facial Cream is richer, for dry to normal skin. See the <a href=\"/#compare\" title=\"Compare our creams\">side-by-side comparison</a>.</p>",
+            "content": "<p>The Hypoallergenic Facial Cream is for sensitive skin: it’s nut free, with no added fragrance. The Advanced Hydration Facial Cream is richer, for dry to normal skin. See the <a href=\"/#compare\" title=\"Compare our creams\">side-by-side comparison</a>.</p>",
             "page": "",
             "open": false
           }
@@ -29,7 +29,7 @@
           "type": "question",
           "settings": {
             "heading": "Is the Hypoallergenic Facial Cream nut free?",
-            "content": "<p>Yes. It uses rice bran oil instead of nut oils, and it’s fragrance free.</p>",
+            "content": "<p>Yes. It uses rice bran oil instead of nut oils, and has no added fragrance.</p>",
             "page": "",
             "open": false
           }

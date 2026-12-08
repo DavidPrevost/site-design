@@ -8,6 +8,25 @@ What remains is on the owner's side:
   real browser.
 - Work through `docs/launch-checklist.md`.
 
+## Brand refresh (2026-12-08)
+The owner updated the logo colors and supplied the final print labels. The theme was recolored to match them, replacing
+the earlier peach/denim/kiln palette described further down.
+- **Colors:** screen values were measured from the label files; CMYK sources are in `docs/customizing.md`.
+  - Logo, top to bottom: tan `#CEA382`, rust `#9C6352`, taupe `#887263`, navy `#253E4A`. Navy is for small accents
+    only.
+  - Label primaries: espresso `#2F180B`, cream `#F0DFCC`, caramel `#A87B5A`.
+  - Derived for readable text: paper `#F8EFE6` (page background), brick `#7F5143` (links), taupe ink `#6A594D`
+    (secondary text).
+  - Matte terracotta from the label accents: `#AE6C51` (stars), clay `#C68769` (scheme 5).
+- **Schemes:** 1 Paper, 2 Cream, 3 Tan, 4 Caramel, 5 Clay, 6 Espresso, 7 White. All pass `npm run contrast`.
+- **Brand details:**
+  - The wordmark is uppercase and widely spaced, like the labels.
+  - The home trust row mirrors the label badges: Mineral enriched, 100% natural ingredients, Made in the USA.
+  - Hero copy is taken from the label statement.
+  - The placeholder bottles carry the label colors.
+  - The FAQ says "no added fragrance".
+- **Docs:** ingredient lists and sizes in the guides now follow the labels.
+
 ## Context
 teraclay.com sells natural mineral skincare. It runs the paid "Trademark" theme (v1.7.3, jQuery-era, with leftover broken Yotpo
 blocks). The owner wants a custom Online Store 2.0 theme that they own, in their warm clay/pastel palette, and editable in the

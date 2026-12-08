@@ -62,13 +62,16 @@
     width: auto;
   }
 
+  /* Uppercase and widely spaced, like the name under the mark on the labels. */
   .logo__wordmark {
+    margin-right: -0.28em;
     font-family: var(--font-heading-family);
     font-style: var(--font-heading-style);
     font-weight: var(--font-heading-weight);
-    font-size: calc(var(--logo-h) * 0.9);
+    font-size: calc(var(--logo-h) * 0.62);
     line-height: 1;
-    letter-spacing: -0.01em;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
     white-space: nowrap;
   }
 {% endstylesheet %}

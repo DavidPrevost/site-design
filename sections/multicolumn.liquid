@@ -33,13 +33,13 @@
               {%- liquid
                 case block.settings.icon
                   when 'mineral', 'chart'
-                    assign circle = 'icon-circle--mist'
+                    assign circle = 'icon-circle--navy'
                   when 'tag', 'drop'
-                    assign circle = 'icon-circle--peach'
+                    assign circle = 'icon-circle--clay'
                   when 'sprout'
-                    assign circle = 'icon-circle--blush'
+                    assign circle = 'icon-circle--caramel'
                   else
-                    assign circle = 'icon-circle--sage'
+                    assign circle = 'icon-circle--tan'
                 endcase
               -%}
               <span class="icon-circle {{ circle }}">{% render 'icon', name: block.settings.icon, size: 24 %}</span>

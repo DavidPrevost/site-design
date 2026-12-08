@@ -26,7 +26,7 @@ Shopify commits theme editor changes back to the connected branch, so run `git p
 | [Install and preview](docs/install.md) | Connect this repository to Shopify as an unpublished theme, preview, publish, roll back |
 | [Customizing](docs/customizing.md) | Color schemes, the two font pairings, logo, menus, page templates, sections |
 | [Product fields and ingredients](docs/custom-data.md) | The metafields and Ingredient metaobject the theme reads, with suggested values |
-| [Reviews](docs/reviews.md) | How the reviews widget is placed and styled, campaign pages, domain change |
+| [Reviews](docs/reviews.md) | How the reviews widget is placed and styled, campaign pages, domains |
 | [Affiliate program](docs/affiliates.md) | Affiliate pages, application emails, the discount banner, portal branding |
 | [Product photography](docs/product-photography.md) | Image specs and a shot list for the new packaging |
 | [Launch checklist](docs/launch-checklist.md) | Everything to set up and test before publishing |

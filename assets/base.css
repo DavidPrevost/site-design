@@ -3,6 +3,26 @@
    snippets/css-variables.liquid (driven by theme settings). Section-specific
    styles live in each section's {% stylesheet %} tag. */
 
+/* ---------- Brand palette ----------
+   Fixed brand colors from the logo and the product labels, used for small
+   accents (icon circles, badges, notices, shadows). Page colors come from the
+   color schemes instead. Navy is an accent only: keep it off large areas. */
+:root {
+  --brand-espresso: #2f180b;
+  --brand-cream: #f0dfcc;
+  --brand-paper: #f8efe6;
+  --brand-caramel: #a87b5a;
+  --brand-tan: #cea382;
+  --brand-rust: #9c6352;
+  --brand-brick: #7f5143; /* rust, deepened so it reads as small text */
+  --brand-taupe: #887263;
+  --brand-taupe-ink: #6a594d;
+  --brand-navy: #253e4a;
+  --brand-terracotta: #ae6c51; /* matte terracotta */
+  --brand-clay: #c68769;
+  --shadow-rgb: 47, 24, 11;
+}
+
 /* ---------- Reset ---------- */
 *,
 *::before,
@@ -98,7 +118,12 @@ a:hover {
 
 .color-scheme-6 :focus-visible,
 .color-scheme-6:focus-visible {
-  outline-color: #ffd6b3;
+  outline-color: var(--brand-tan);
+}
+
+.color-scheme-4 :focus-visible,
+.color-scheme-4:focus-visible {
+  outline-color: var(--color-foreground);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -317,7 +342,7 @@ h4,
   content: '';
   width: 1.75rem;
   height: 2px;
-  background-color: #cc8062;
+  background-color: var(--brand-terracotta);
 }
 
 .eyebrow--plain {
@@ -517,22 +542,18 @@ h4,
 
 .badge--light {
   background-color: #fff;
-  color: #3b2e25;
+  color: var(--brand-espresso);
 }
 
 .badge--accent {
-  background-color: #ffebdb;
-  color: #7a3e2a;
+  background-color: var(--brand-tan);
+  color: var(--brand-espresso);
 }
 
-.badge--info {
-  background-color: #e1e8eb;
-  color: #33474f;
-}
-
+.badge--info,
 .badge--success {
-  background-color: #e4e8dc;
-  color: #3f4a35;
+  background-color: color-mix(in srgb, var(--brand-navy) 14%, #fff);
+  color: var(--brand-navy);
 }
 
 .badge--outline {
@@ -629,13 +650,13 @@ select.input {
 }
 
 .form-message--success {
-  background-color: #e4e8dc;
-  color: #3f4a35;
+  background-color: color-mix(in srgb, var(--brand-navy) 14%, #fff);
+  color: var(--brand-navy);
 }
 
 .form-message--error {
-  background-color: #ffebdb;
-  color: #7a3e2a;
+  background-color: color-mix(in srgb, var(--brand-clay) 28%, #fff);
+  color: var(--brand-brick);
 }
 
 /* ---------- Search form ---------- */
@@ -857,7 +878,7 @@ select.input {
 .drawer__overlay {
   position: absolute;
   inset: 0;
-  background-color: rgba(59, 46, 37, 0.45);
+  background-color: rgba(var(--shadow-rgb), 0.45);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
@@ -875,7 +896,7 @@ select.input {
   width: min(26.5rem, 92vw);
   background-color: var(--color-background);
   color: var(--color-foreground);
-  box-shadow: 0 0 40px rgba(59, 46, 37, 0.2);
+  box-shadow: 0 0 40px rgba(var(--shadow-rgb), 0.2);
   transition: transform 0.3s ease;
 }
 
@@ -931,24 +952,24 @@ select.input {
   color: var(--icon-circle-fg, var(--color-accent));
 }
 
-.icon-circle--peach {
-  --icon-circle-bg: #ffebdb;
-  --icon-circle-fg: #9e5439;
+.icon-circle--clay {
+  --icon-circle-bg: color-mix(in srgb, var(--brand-clay) 32%, #fff);
+  --icon-circle-fg: var(--brand-brick);
 }
 
-.icon-circle--mist {
-  --icon-circle-bg: #e1e8eb;
-  --icon-circle-fg: #4a6470;
+.icon-circle--navy {
+  --icon-circle-bg: color-mix(in srgb, var(--brand-navy) 16%, #fff);
+  --icon-circle-fg: var(--brand-navy);
 }
 
-.icon-circle--sage {
-  --icon-circle-bg: #e4e8dc;
-  --icon-circle-fg: #5e6b52;
+.icon-circle--tan {
+  --icon-circle-bg: color-mix(in srgb, var(--brand-tan) 42%, #fff);
+  --icon-circle-fg: #6e4c32;
 }
 
-.icon-circle--blush {
-  --icon-circle-bg: #f5ddd3;
-  --icon-circle-fg: #9e5439;
+.icon-circle--caramel {
+  --icon-circle-bg: color-mix(in srgb, var(--brand-caramel) 30%, #fff);
+  --icon-circle-fg: var(--brand-espresso);
 }
 
 .icon-circle--cream {

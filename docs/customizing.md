@@ -5,32 +5,41 @@ Everything below is done in **Online Store → Themes → Customize**. Theme-wid
 
 ## Colors
 
-**Theme settings → Colors** holds seven color schemes. Every section has a *Color scheme* setting that picks one.
+**Theme settings → Colors** holds seven color schemes. Every section has a *Color scheme* setting that picks one. The
+schemes are built from the logo and label colors.
 
-| Scheme | Default look | Used for |
+| Scheme | Background | Used for |
 |---|---|---|
-| Scheme 1 | Cream background, umber text, kiln buttons | Default for most pages |
-| Scheme 2 | Sand | Alternating bands: trust row, story, key ingredients |
-| Scheme 3 | Peach | Newsletter and promotions |
-| Scheme 4 | Blush | Soft feature areas |
-| Scheme 5 | Mist (cool blue-grey) | Contrast: the "Compare our creams" card |
-| Scheme 6 | Umber (dark) | Announcement bar, footer, affiliate band |
+| Scheme 1 | Paper: a lighter tint of the label cream | Default for most pages |
+| Scheme 2 | Cream: the Advanced Hydration label | Alternating bands: trust row, story, key ingredients, FAQ |
+| Scheme 3 | Tan: the top bar of the logo | Newsletter and promotions |
+| Scheme 4 | Caramel: the Hypoallergenic label | Spare, for a feature band |
+| Scheme 5 | Clay: a matte terracotta from the label accents | The "Compare our creams" card |
+| Scheme 6 | Espresso: the cleanser label | Announcement bar, footer, affiliate band |
 | Scheme 7 | White | Plain white areas |
 
-Each scheme has eight colors: background, cards/image backgrounds, text, secondary text, links/labels,
-button, button label and borders.
+Each scheme has eight colors: background, cards/image backgrounds, text, secondary text, links/labels, button, button
+label and borders.
 
-**Brand colors** (from your logo file):
-- Denim `#4A6470`
-- Taupe `#877161`
-- Terracotta `#CC8062`
-- Peach `#FFD6B3`
+**Brand colors.** On-screen values, measured from the final label files:
 
-**Working colors:**
-- Kiln `#9E5439`: a deeper terracotta that stays readable for buttons and links
-- Umber `#3B2E25`: text
-- Taupe ink `#6A5E4D`: secondary text
-- Clay `#B5694C`: review stars
+| Color | CMYK | Hex | Where it's used |
+|---|---|---|---|
+| Espresso | 55/72/78/77 | `#2F180B` | Text; the dark scheme |
+| Cream | 5/12/18/0 | `#F0DFCC` | Bands, product image backgrounds |
+| Caramel | 31/51/68/9 | `#A87B5A` | Scheme 4 |
+| Tan | 20/36/51/0 | `#CEA382` | Logo; scheme 3; links and buttons on dark backgrounds |
+| Rust | 33/62/67/16 | `#9C6352` | Logo; buttons |
+| Taupe | 44/51/59/15 | `#887263` | Logo |
+| Navy | 85/64/52/43 | `#253E4A` | Logo; small accents only (focus outlines, the mineral icon, small notices) |
+
+**Working colors** (derived from the brand colors so text stays readable):
+- Paper `#F8EFE6`: the default page background
+- Brick `#7F5143`: links and small accent text. Rust is slightly too light for small text.
+- Taupe ink `#6A594D`: secondary text
+- Matte terracotta `#AE6C51`: review stars and small rules. Clay `#C68769` (scheme 5) comes from the same label accents.
+
+Keep navy off large areas such as section backgrounds or big buttons.
 
 The repository runs an automatic contrast check on the schemes, so if a color you pick in the editor makes text hard
 to read, the check flags it on GitHub.

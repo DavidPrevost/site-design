@@ -14,13 +14,13 @@
   assign icon = icon | default: 'leaf'
   case icon
     when 'mineral'
-      assign circle = 'icon-circle--mist'
+      assign circle = 'icon-circle--navy'
     when 'drop'
-      assign circle = 'icon-circle--peach'
+      assign circle = 'icon-circle--clay'
     when 'sprout'
-      assign circle = 'icon-circle--blush'
+      assign circle = 'icon-circle--caramel'
     else
-      assign circle = 'icon-circle--sage'
+      assign circle = 'icon-circle--tan'
   endcase
   if url != blank
     assign tag = 'a'

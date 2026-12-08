@@ -50,14 +50,14 @@ random, so the URL handle can't stand in for them.
 
 You can add text or images above the form with the other sections in the editor.
 
-## When you change domains
+## Domains
 
-The widget loads reviews from `reviews.teraclay.com`. The reviews server only answers pages served from domains in its
-`STOREFRONT_ORIGIN` list. Today that's `https://teraclay.myshopify.com`, because `www.teraclay.com` forwards there.
+The widget loads reviews from `reviews.teraclay.com`. The reviews server only answers pages served from addresses in
+its `STOREFRONT_ORIGIN` list. That list already includes `https://teraclay.com`, `https://www.teraclay.com` and
+`https://teraclay.myshopify.com`, so reviews work on every address the store uses.
 
-When you point `www.teraclay.com` straight at Shopify (see [launch-checklist.md](launch-checklist.md)), add
-`https://www.teraclay.com` (and `https://teraclay.com`) to `STOREFRONT_ORIGIN` on the reviews server and restart it. Do
-this **before** switching the domain, or reviews show "Reviews Unavailable" until you do.
+If you ever add another domain, add it to `STOREFRONT_ORIGIN` on the reviews server and restart it **before** pointing
+the domain at the store. Otherwise reviews show "Reviews Unavailable" on that domain.
 
 ## Google review stars (optional follow-up)
 
